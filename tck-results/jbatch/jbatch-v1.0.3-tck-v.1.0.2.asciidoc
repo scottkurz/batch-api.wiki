@@ -1,0 +1,44 @@
+= TCK Results Summary (JBatch v1.0.3 against TCK v1.0.2 )
+
+== Required Info 
+
+* *Statement of Acceptance of the terms of the EFTL:*
++
+We accept the terms of the EFTL.
+* *Product Name, Version and download URL (if applicable):*
++
+The former (JSR 352) reference implementation informally known as "jbatch", with Maven coordinates:  https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.container/1.0.3/com.ibm.jbatch.container-1.0.3.jar[implementation] and https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.spi/1.0.3/com.ibm.jbatch.spi-1.0.3.jar[SPI] jars.
+* Specification Name, Version and download URL
++
+Jakarta Batch, V1.0, with specification document https://github.com/jakartaee/specifications/blob/batch-1.0/batch/1.0/batch_1.0.pdf[here].
+* TCK Version, digital SHA-256l fingerprint and download URL
++
+TCK Version 1.0.2, 
+* Implementation runtime Version(s) tested
+* Public URL of TCK Results Summary
+* Any Additional Specification Certification Requirements
+* Java runtime used to run the implementation
+* Summary of the information for the certification environment, operating system, cloud, ...
+* A statement attesting that all TCK requirements have been met, including any compatibility rules
+
+== TCK Output Capture
+
+* *CI Version Tested:*  v1.0.3 
+* *Java Version(s) Tested:*  Java 8
+
+* *Project Link:*  https://github.com/WASdev/standards.jsr352.jbatch
+* *Results Summary:* 
+** **Signature Test**
+
+  STATUS:Passed.
+
+** **Implementation Test NG suite**
+
+   [testng] ===============================================
+   [testng] Jakarta Batch TCK SE
+   [testng] Total tests run: 152, Failures: 0, Skips: 0
+   [testng] ===============================================
+
+* **Notes:**
+** Instructions on how to duplicate this run are zipped up within the TCK zip itself, as file **how-to-run-tck-against-jbatch-script.sh**.
+** This detailed link:tck-results/jbatch/runlog-jbatch-v1.0.3-tck-v1.0.2.txt[execution log] is saved for reference.
