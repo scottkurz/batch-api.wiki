@@ -4,31 +4,59 @@
 
 * *Statement of Acceptance of the terms of the EFTL:*
 +
-We accept the terms of the EFTL.
+We (IBM), in executing the TCK and producing this results summary, accept the terms of the EFTL.
 * *Product Name, Version and download URL (if applicable):*
 +
-The former (JSR 352) reference implementation informally known as "jbatch", with Maven coordinates:  https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.container/1.0.3/com.ibm.jbatch.container-1.0.3.jar[implementation] and https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.spi/1.0.3/com.ibm.jbatch.spi-1.0.3.jar[SPI] jars.
-* Specification Name, Version and download URL
+N/A - the implementation is tested outside of a "product".
+* *Implementation runtime Version(s) tested:*
++
+The former reference implementation, informally known as "jbatch", Version 1.0.3.
++
+Maven download links provided for https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.container/1.0.3/com.ibm.jbatch.container-1.0.3.jar[implementation] and https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.spi/1.0.3/com.ibm.jbatch.spi-1.0.3.jar[SPI] jars.  The project source repository is  https://github.com/WASdev/standards.jsr352.jbatch[here].
+* *Specification Name, Version and download URL:*
 +
 Jakarta Batch, V1.0, with specification document https://github.com/jakartaee/specifications/blob/batch-1.0/batch/1.0/batch_1.0.pdf[here].
-* TCK Version, digital SHA-256l fingerprint and download URL
+* *TCK Version, digital SHA-256l fingerprint and download URL:*
 +
-TCK Version 1.0.2, 
-* Implementation runtime Version(s) tested
-* Public URL of TCK Results Summary
-* Any Additional Specification Certification Requirements
-* Java runtime used to run the implementation
-* Summary of the information for the certification environment, operating system, cloud, ...
-* A statement attesting that all TCK requirements have been met, including any compatibility rules
+Jakarta Batch TCK Version 1.0.2 - available for official download https://download.eclipse.org/jakartabatch/tck/eftl/jakarta.batch.official.tck-1.0.2.zip[here], and also unofficially via Maven coordinates: `jakarta.batch:jakarta.batch.official.tck:1.0.2`.
++
+
+    SHA256:  019C3BDF3434C7434C4BA5B73136DEEFB36839426165054A228C893090AE538B
+
+
+* *Public URL of TCK Results Summary:*
++
+https://github.com/ee4j/batch-api/wiki/jbatch-v1.0.3-tck-v.1.0.2
+
+* *Any Additional Specification Certification Requirements:*
+N/A
+* *Java runtime used to run the implementation:*
++
+Java 8
++
+  openjdk version "1.8.0_212"
+  OpenJDK Runtime Environment (build 1.8.0_212-b04)
+  OpenJDK 64-Bit Server VM (build 25.212-b04, mixed mode)
+
+* *Summary of the information for the certification environment, operating system, cloud, ...:*
++
+  $ uname -a
+  Linux skr 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 EDT 2019 x86_64 x86_64 x86_64 GNU/Linux
+  
+  $ cat /etc/os-release
+  NAME="Red Hat Enterprise Linux Server"
+  VERSION="7.6 (Maipo)"
+
+* *A statement attesting that all TCK requirements have been met, including any compatibility rules:*
+
+On behalf of IBM, I confirm all TCK requirements and compatibility rules were met in the running of this TCK.
+
 
 == TCK Output Capture
 
-* *CI Version Tested:*  v1.0.3 
-* *Java Version(s) Tested:*  Java 8
-
-* *Project Link:*  https://github.com/WASdev/standards.jsr352.jbatch
 * *Results Summary:* 
 ** **Signature Test**
+*** *Java Version(s) Tested:*  Java 8
 
   STATUS:Passed.
 

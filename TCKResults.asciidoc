@@ -5,4 +5,4 @@ In compliance with the  https://www.eclipse.org/legal/tck.php[Eclipse Foundation
 
 == Results Index
 
-Results are organized link:tck-results/index[here].
+Results are organized link:results-index[here].
