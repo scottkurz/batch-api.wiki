@@ -10,6 +10,7 @@
 * different ref types
 * Inject of JobOperator
 * UPDATE to platform spec as well
+* fix default value getting clobbered ?
 . MISC
 .. module-info https://github.com/eclipse-ee4j/batch-api/issues/180
 . TCK
