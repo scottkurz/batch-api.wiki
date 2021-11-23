@@ -8,9 +8,10 @@
 * artifacts honoring scopes
 * non-CDI default
 * different ref types
-* Inject of JobOperator
 * UPDATE to platform spec as well
 * fix default value getting clobbered ?
+.. NOT GOING TO MAKE IT
+* inject JobOperator
 . MISC
 .. module-info https://github.com/eclipse-ee4j/batch-api/issues/180
 . TCK
