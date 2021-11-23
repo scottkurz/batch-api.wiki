@@ -9,6 +9,7 @@
 * non-CDI default
 * different ref types
 * Inject of JobOperator
+* UPDATE to platform spec as well
 . MISC
 .. module-info https://github.com/eclipse-ee4j/batch-api/issues/180
 . TCK
