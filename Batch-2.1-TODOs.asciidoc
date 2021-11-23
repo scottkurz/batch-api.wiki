@@ -8,6 +8,7 @@
 * artifacts honoring scopes
 * non-CDI default
 * different ref types
+* Inject of JobOperator
 . MISC
 .. module-info https://github.com/eclipse-ee4j/batch-api/issues/180
 . TCK
