@@ -1,0 +1,24 @@
+= TODOS
+
+. BatchProperty
+* standard types
+* STRETCH .. inject all properties:  https://github.com/eclipse-ee4j/batch-api/issues/43
+. CDI integration
+* artifacts as beans
+* artifacts honoring scopes
+* non-CDI default
+* different ref types
+. MISC
+.. module-info https://github.com/eclipse-ee4j/batch-api/issues/180
+. TCK
+  * EE vs SE profiles
+  * SigTest
+  * Rewrite reference doc for Arq
+. Remove Batch from Platform TCK
+. RI
+  * copy CDI logic from OL
+. SPEC DOC
+. STRETCH
+* access job params from job ctxhttps://github.com/eclipse-ee4j/batch-api/issues/140
+. Execute, collect, and report results
+
