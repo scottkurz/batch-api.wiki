@@ -1,5 +1,6 @@
 = TODOS
 
+. build w/ right level of Java
 . BatchProperty
 * standard types
 * STRETCH .. inject all properties:  https://github.com/eclipse-ee4j/batch-api/issues/43
